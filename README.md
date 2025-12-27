@@ -1,0 +1,2 @@
+# -Sales-Performance-Analysis-and-Healthcare-Data-Analysis
+This repository contains Sales Performance and Healthcare Data Analysis projects using Python. It covers data cleaning, KPI analysis, exploratory data analysis, and visualizations using Pandas, NumPy, Matplotlib, and Seaborn. The projects highlight revenue trends, sales insights, patient demographics, diagnosis patterns, and data-driven decision
